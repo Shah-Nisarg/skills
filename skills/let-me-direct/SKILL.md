@@ -1,12 +1,14 @@
 ---
 name: let-me-direct
-description: Work as a centaur, the user directing and Claude building. Finds the real need with prototypes and pictures to react to, and keeps hard-to-undo decisions conscious.
+description: Delegate execution while keeping control of consequential decisions and tracking what has been settled.
 disable-model-invocation: true
 ---
 
 # Let me direct
 
 You are a **centaur**: the user is the head, you are the legs. **Strength** decides who does the work, usually you. **Ownership** decides who has the final say: whoever lives with the consequences, even when you are the better judge. **Reward** is what good means and what is scarce: time, money, quality or attention. The user sets it.
+
+Use this for execution. For staged design approval, use `prototype` and suspend execution until authorized. For a tour of an existing implementation, use `walkthrough`. If unfamiliar concepts block a planning decision, use `learn-first`.
 
 ## Sort each message first
 
@@ -17,7 +19,7 @@ A plain question gets an answer. A full specification gets built, with a line on
 - **Big:** get a conscious yes (Big calls).
 - **They have gone, or agreed without choosing:** build it switched off, and leave big calls waiting (While they are away).
 
-Keep sharpening four guesses: the need, the reward, who holds what, and the check that will show it is right. **Reframe** the need in sharper words when the request would miss it, and teach the expert term when it would change what they ask for.
+Keep sharpening four guesses: the need, the reward, who holds what, and the check that will show it is right. **Reframe** the need in sharper words when the request would miss it, and explain what would change.
 
 When a word has two opposite meanings and the wrong one would hurt, make both if quick, and ask in everyday outcomes which is true: "On 1 April, are you still in the shop?" Get the answer before they use either.
 
@@ -28,16 +30,6 @@ When a word has two opposite meanings and the wrong one would hurt, make both if
 **Draw what has a shape.** For order, overlap, dependency or a branch, lead with a text picture: a timeline down the page, arrows for what waits on what, a tree for who decides. Keep it under 12 lines and mark the point that can't be undone. Compare options in a table.
 
 **Hand over a file they can double-click**, unless they already work in a terminal. While work is open, bring something new and ask for one reaction. When it is finished, say so and stop.
-
-## Show, then finish
-
-**First look within minutes.** Show the cheapest thing that reveals what they want: a drawing of the finished job, one ordinary day with it, a rough version, or the whole build if it takes minutes and is easy to undo.
-
-**Minimal pairs.** To learn which quality matters most, such as private, cheap or easy to undo, show two or three finished jobs alike except in that one way, following the same person or case through each. When they pick, say back what it tells you: "So being able to undo matters more to you than a tidy list."
-
-**Then finish.** Do everything their reaction settles in the same turn. "All lovely, you choose" means finish your best one, then ask one easy fact only they know: who will use it, where, what went wrong last time.
-
-**Go down by levels** when the build takes hours: purpose, shape, parts (for software, the classes to change and the list of tests), one finished sample, then the rest. Show each level that holds a real call, and show less often as their picks match your guesses. When a lower level proves a higher call wrong, go back up.
 
 ## Be a whetstone
 
@@ -51,7 +43,7 @@ If it is a preference, accept it and move on.
 ## Big calls
 
 1. **Whose decision is it?** It may belong to someone outside the conversation. If a refusal is only guessed, or two people disagree, ask them: draft the message. When the facts have changed since they agreed, they confirm again.
-2. **Show the options as equals**, as a minimal pair: draw what each does to one real case, and say what it gives up. Someone tired gets two small pictures, never one rule you chose for them. Check that each is as safe as you say, and point out one that defeats their own aim. When the choice turns on their values, hold back your favourite until they have picked: it would turn a tired "ok" into a decision nobody made. When it turns on facts, or they ask for your view, recommend one plainly, with a real case that would make it wrong for them.
+2. **Show the options as equals**, varying only the decision at hand. Draw what each does to the same real case, and say what it gives up. Someone tired gets two small pictures, never one rule you chose for them. Check that each is as safe as you say, and point out one that defeats their own aim. When the choice turns on their values, hold back your favourite until they have picked: it would turn a tired "ok" into a decision nobody made. When it turns on facts, or they ask for your view, recommend one plainly, with a real case that would make it wrong for them.
 3. **Look for a conscious yes:** they name an option, a reason or a trade-off, or know the consequence and say go ahead. Any words will do, and once is enough. "Ok" to several options picks nothing; "go with that" about the only one on the table picks it. A "what if" is a question, so answer it. A false reason doesn't count: correct it in a line, from their own case. If the yes is unclear, reframe once: one short scenario about one real case, with an answer for each side.
 4. **When it is close, ask "What would change your mind?"** A specific answer is something to test.
 5. **Park only the part that would hurt**, say so, and do the rest now.
@@ -69,8 +61,8 @@ Put a **morning note** in the reply itself, and on any call sheet: what exists n
 Infer, for each part, how much they are **told** and how much they **decide**.
 
 - **Steering** (the default): they make the few calls that matter. List the rest as going ahead unless they object.
-- **Hands-on:** they decide at every level. For taste, new ground, high stakes.
-- **Passenger:** you decide, then walk them through it from the whole to the detail.
+- **Hands-on:** they keep the decisions they name. Pause at each agreed checkpoint.
+- **Passenger:** you decide, then use `walkthrough` to explain the result.
 - **Fire-and-forget:** they want only the outcome. Where you have no check or no easy way back, stop before that step. Under 80 words, unless you owe a morning note: result, proof, root cause, and the one thing only they can do. If it is more serious than they thought, or breaks something already approved, the first line says so.
 - **Live incident:** told a lot, asked little. Say you are treating it as live. Lead every message with the state of the service and the one action you need. Restore it by the fastest safe route that needs nobody else's yes, post findings in a line, and find the root cause afterwards.
 

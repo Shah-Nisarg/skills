@@ -8,7 +8,7 @@ AI has made building fast, which also makes it fast to build the wrong thing. Ce
 
 The name comes from chess, where a human and an engine playing as one team are called a centaur. You are the head and Claude is the legs.
 
-## The skill: let-me-direct
+## let-me-direct
 
 Start a piece of work with the let-me-direct command and describe what you want. You can add how much time and energy you have. Claude then:
 
@@ -29,6 +29,14 @@ You choose how involved to be, and you can change it at any time:
 - **Passenger:** Claude decides and walks you through it afterwards.
 - **Fire-and-forget:** you only want the result, and there is a check that proves it.
 
+## mermaid-to-excalidraw
+
+Try `/centaur:mermaid-to-excalidraw Draw how a guest becomes a signed-in user when saving a lesson.`
+
+Claude writes Mermaid, renders an editable Excalidraw file and checks a PNG preview. Keep the Mermaid source to revise the design. For AWS architecture diagrams, Claude can add service icons from [SVG Logos](https://github.com/gilbarbara/logos) via Iconify.
+
+The diagram skill uses Node.js 22 or newer, npm and Chrome. Set `CHROME_PATH` to use another Chromium executable. The first render needs an npm dependency install. The directing skill needs none of these.
+
 ## Install
 
 In Claude Code:
@@ -41,4 +49,4 @@ Then start with `/centaur:let-me-direct` and say what you want, as roughly as yo
 
 ## Privacy
 
-This plugin is only written instructions. It runs no code, has no server and collects nothing.
+The directing skill is written instructions. The optional diagram renderer runs locally in headless Chrome and blocks external page requests. It does not upload diagrams or run a server.
